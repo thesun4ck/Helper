@@ -1,0 +1,26 @@
+{
+  "hotkeys": [],
+  "classes": [],
+  "voice": [
+    {
+      "id": "1776022644681",
+      "name": "AnyDesk",
+      "path": "D:\\exe\\AnyDesk.exe",
+      "trigger": "кубики"
+    }
+  ],
+  "whitelist": [],
+  "macros": [],
+  "plugins_enabled": {},
+  "learned_commands": [
+    {
+      "id": "lc_1776018793342",
+      "phrase": "привет",
+      "action_type": "search",
+      "action_data": "жди докса",
+      "action_label": "Найти: жди докса",
+      "uses": 3,
+      "created_at": "2026-04-12T21:33:13"
+    }
+  ]
+}

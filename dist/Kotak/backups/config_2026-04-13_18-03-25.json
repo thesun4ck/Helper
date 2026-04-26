@@ -1,0 +1,16 @@
+{
+  "hotkeys": [],
+  "classes": [],
+  "voice": [
+    {
+      "id": "1776022912341",
+      "name": "AnyDesk",
+      "path": "D:\\exe\\AnyDesk.exe",
+      "trigger": "ананас"
+    }
+  ],
+  "whitelist": [],
+  "macros": [],
+  "plugins_enabled": {},
+  "learned_commands": []
+}

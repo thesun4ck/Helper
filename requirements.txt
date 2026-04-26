@@ -1,0 +1,11 @@
+pywebview
+keyboard
+vosk
+pyaudio
+psutil
+pyinstaller
+pystray
+pillow
+pycaw
+comtypes
+pyautogui

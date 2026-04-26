@@ -1,0 +1,42 @@
+{
+  "hotkeys": [],
+  "classes": [
+    {
+      "id": "class_1777133612811",
+      "name": "котак",
+      "items": [
+        {
+          "id": "1777133665662",
+          "name": "Majestic Launcher",
+          "path": "C:\\Users\\user\\AppData\\Local\\MajesticLauncher\\Majestic Launcher.exe",
+          "trigger": ""
+        }
+      ],
+      "trigger": "играть"
+    }
+  ],
+  "voice": [
+    {
+      "id": "voice_class_class_1777133612811",
+      "name": "Класс: котак",
+      "path": "__class__class_1777133612811",
+      "trigger": "играть",
+      "classId": "class_1777133612811",
+      "isClass": true
+    }
+  ],
+  "whitelist": [],
+  "macros": [],
+  "plugins_enabled": {},
+  "learned_commands": [
+    {
+      "id": "lc_1777134777390",
+      "phrase": "почта",
+      "action_type": "search",
+      "action_data": "https://mail.google.com/mail/u/0/#inbox",
+      "action_label": "Найти: https://mail.google.com/mail/u/0/#inbox",
+      "uses": 1,
+      "created_at": "2026-04-25T19:32:57"
+    }
+  ]
+}

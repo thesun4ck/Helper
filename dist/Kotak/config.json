@@ -1,0 +1,44 @@
+{
+  "hotkeys": [],
+  "classes": [
+    {
+      "id": "class_1777133612811",
+      "name": "котак",
+      "items": [
+        {
+          "id": "1777133665662",
+          "name": "Majestic Launcher",
+          "path": "C:\\Users\\user\\AppData\\Local\\MajesticLauncher\\Majestic Launcher.exe",
+          "trigger": ""
+        },
+        {
+          "id": "1777134924386",
+          "name": "Spotify",
+          "path": "C:\\Users\\user\\AppData\\Roaming\\Spotify\\Spotify.exe",
+          "trigger": ""
+        }
+      ],
+      "trigger": "хуй"
+    }
+  ],
+  "voice": [
+    {
+      "id": "voice_class_class_1777133612811",
+      "name": "Класс: котак",
+      "path": "__class__class_1777133612811",
+      "trigger": "хуй",
+      "classId": "class_1777133612811",
+      "isClass": true
+    },
+    {
+      "id": "1777134993539",
+      "name": "Majestic Launcher",
+      "path": "C:\\Users\\user\\AppData\\Local\\MajesticLauncher\\Majestic Launcher.exe",
+      "trigger": "соси"
+    }
+  ],
+  "whitelist": [],
+  "macros": [],
+  "plugins_enabled": {},
+  "learned_commands": []
+}
